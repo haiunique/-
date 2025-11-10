@@ -1,0 +1,96 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff6f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 20px 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h1 {
+  color: #ff4081;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input[type="text"] {
+  padding: 8px;
+  margin-bottom: 16px;
+  border: 2px solid #ff80ab;
+  border-radius: 8px;
+  width: 60%;
+}
+
+button {
+  background-color: #ff80ab;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #ff4081;
+}
+
+#resetButton {
+  background-color: #90caf9;
+}
+
+#resetButton:hover {
+  background-color: #64b5f6;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#participantsList p {
+  margin: 4px 0;
+  color: #333;
+}
+
+#winnerDisplay {
+  font-size: 18px;
+  color: #4caf50;
+  font-weight: bold;
+  margin-top: 10px;
+}
+#winnerDisplay {
+  font-size: 20px;
+  font-weight: bold;
+  color: #4caf50;
+  margin-top: 15px;
+  text-shadow: 0 0 10px #a5d6a7, 0 0 20px #81c784;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #a5d6a7, 0 0 10px #81c784;
+  }
+  to {
+    text-shadow: 0 0 20px #66bb6a, 0 0 30px #43a047;
+  }
+}
